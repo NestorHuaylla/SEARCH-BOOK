@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T00:03:55.563080Z",
-  "total_records": 2285,
-  "catalog_sha256": "f7567c290250c7ee273bd8bface5b3ad497e273b5b9629a83e0ccf488ddc4ba9",
+  "generated_at": "2026-12-03T05:23:42.666864Z",
+  "total_records": 2286,
+  "catalog_sha256": "ec503f351d0b8c4caf2d37b4c660befa49bc9e7338bd8ffbf03d654c358d3fff",
   "providers": {
     "DOAB": {
       "records": 750,
@@ -37,7 +37,7 @@
       "retained": false
     },
     "OpenStax": {
-      "records": 110,
+      "records": 111,
       "status": "ok",
       "retained": false
     },
@@ -56,17 +56,17 @@
     {
       "path": "data/shards/books-0000.json",
       "records": 1000,
-      "bytes": 2598104
+      "bytes": 2613564
     },
     {
       "path": "data/shards/books-0001.json",
       "records": 1000,
-      "bytes": 2698852
+      "bytes": 2693877
     },
     {
       "path": "data/shards/books-0002.json",
-      "records": 285,
-      "bytes": 864321
+      "records": 286,
+      "bytes": 864159
     }
   ]
 }
