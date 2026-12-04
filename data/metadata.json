@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:23:42.666864Z",
-  "total_records": 2286,
-  "catalog_sha256": "ec503f351d0b8c4caf2d37b4c660befa49bc9e7338bd8ffbf03d654c358d3fff",
+  "generated_at": "2026-12-04T06:14:41.725306Z",
+  "total_records": 2287,
+  "catalog_sha256": "11cc1b3689b083524698b33509d27b14849cf9e25cc78604d67d68976b6dea7f",
   "providers": {
     "DOAB": {
       "records": 750,
@@ -11,7 +11,7 @@
       "error": "DOAB: request failed: 403 Client Error: Forbidden for url: https://directory.doabooks.org/rest/search?query=dc.type%3Abook&expand=metadata%2Cbitstreams&limit=25&offset=0&sort=dc.date.accessioned_dt&order=DESC"
     },
     "Free Programming Books": {
-      "records": 176,
+      "records": 177,
       "status": "ok",
       "retained": false
     },
@@ -43,8 +43,9 @@
     },
     "Project Gutenberg": {
       "records": 320,
-      "status": "ok",
-      "retained": false
+      "status": "error",
+      "retained": true,
+      "error": "Project Gutenberg: request failed: HTTPSConnectionPool(host='gutendex.com', port=443): Max retries exceeded with url: /books/?page=6 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='gutendex.com', port=443): Read timed out. (read timeout=30)\"))"
     },
     "Standard Ebooks": {
       "records": 15,
@@ -56,17 +57,17 @@
     {
       "path": "data/shards/books-0000.json",
       "records": 1000,
-      "bytes": 2613564
+      "bytes": 2615319
     },
     {
       "path": "data/shards/books-0001.json",
       "records": 1000,
-      "bytes": 2693877
+      "bytes": 2733458
     },
     {
       "path": "data/shards/books-0002.json",
-      "records": 286,
-      "bytes": 864159
+      "records": 287,
+      "bytes": 844855
     }
   ]
 }
