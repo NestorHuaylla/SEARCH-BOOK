@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:58:16.412947Z",
+  "generated_at": "2026-12-09T19:11:01.159266Z",
   "total_records": 2287,
-  "catalog_sha256": "2cf835da84e5e24d657483d63fb1d3f2860d381613c20cca742e9886b0fd2697",
+  "catalog_sha256": "660302a3282b8b8ff411b1ee737aabda305d156915de0484526b452ec28f6332",
   "providers": {
     "DOAB": {
       "records": 750,
@@ -56,17 +56,17 @@
     {
       "path": "data/shards/books-0000.json",
       "records": 1000,
-      "bytes": 2604942
+      "bytes": 2602636
     },
     {
       "path": "data/shards/books-0001.json",
       "records": 1000,
-      "bytes": 2699598
+      "bytes": 2698575
     },
     {
       "path": "data/shards/books-0002.json",
       "records": 287,
-      "bytes": 869964
+      "bytes": 868736
     }
   ]
 }
