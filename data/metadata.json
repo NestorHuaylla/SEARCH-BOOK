@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T19:11:01.159266Z",
-  "total_records": 2287,
-  "catalog_sha256": "660302a3282b8b8ff411b1ee737aabda305d156915de0484526b452ec28f6332",
+  "generated_at": "2026-12-10T21:05:19.769274Z",
+  "total_records": 2288,
+  "catalog_sha256": "95c92b69af49f4bfb6f8f8db3dc41f85802ace45587d78e5e0a6f0a9300b22de",
   "providers": {
     "DOAB": {
       "records": 750,
@@ -27,7 +27,7 @@
       "error": "OAPEN Library: request failed: 403 Client Error: Forbidden for url: https://library.oapen.org/rest/search?query=dc.type%3Abook&expand=metadata%2Cbitstreams&limit=25&offset=0&sort=dc.date.accessioned_dt&order=DESC"
     },
     "Open Library": {
-      "records": 345,
+      "records": 346,
       "status": "ok",
       "retained": false
     },
@@ -56,17 +56,17 @@
     {
       "path": "data/shards/books-0000.json",
       "records": 1000,
-      "bytes": 2602636
+      "bytes": 2609997
     },
     {
       "path": "data/shards/books-0001.json",
       "records": 1000,
-      "bytes": 2698575
+      "bytes": 2710523
     },
     {
       "path": "data/shards/books-0002.json",
-      "records": 287,
-      "bytes": 868736
+      "records": 288,
+      "bytes": 872773
     }
   ]
 }
