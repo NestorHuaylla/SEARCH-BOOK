@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T14:39:15.768678Z",
-  "total_records": 2286,
-  "catalog_sha256": "e52689609e1fd118953a8073bcd32dd3f6e53219c3fa2c574172125b8ab3000a",
+  "generated_at": "2026-12-29T13:50:06.263332Z",
+  "total_records": 2287,
+  "catalog_sha256": "442cf01cd24c28dc2fe5d391b904519ce59385cd32979b02e63c382e432def9c",
   "providers": {
     "DOAB": {
       "records": 750,
@@ -43,8 +43,9 @@
     },
     "Project Gutenberg": {
       "records": 320,
-      "status": "ok",
-      "retained": false
+      "status": "error",
+      "retained": true,
+      "error": "Project Gutenberg: request failed: HTTPSConnectionPool(host='gutendex.com', port=443): Max retries exceeded with url: /books/?page=7 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='gutendex.com', port=443): Read timed out. (read timeout=30)\"))"
     },
     "Standard Ebooks": {
       "records": 15,
@@ -56,17 +57,17 @@
     {
       "path": "data/shards/books-0000.json",
       "records": 1000,
-      "bytes": 2613143
+      "bytes": 2608775
     },
     {
       "path": "data/shards/books-0001.json",
       "records": 1000,
-      "bytes": 2717157
+      "bytes": 2721832
     },
     {
       "path": "data/shards/books-0002.json",
-      "records": 286,
-      "bytes": 866705
+      "records": 287,
+      "bytes": 871158
     }
   ]
 }
